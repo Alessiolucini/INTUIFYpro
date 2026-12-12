@@ -72,6 +72,9 @@ return [
     // SITE_PREVIEW=1 shows content still pending confirmation (projects, founder bio…).
     // Never set it in production.
     'site_preview' => getenv('SITE_PREVIEW') === '1',
+    // Google Tag Manager container, loaded only after cookie consent (includes/consent-head.php).
+    // GTM_ID overrides it; any value that is not a container id (e.g. "off") disables GTM and the banner.
+    'gtm_id' => strtoupper(trim((string) (getenv('GTM_ID') ?: 'GTM-N643ZR83'))),
 
     // =========================================================================
     // Server Control Center (monitoring) — internal URLs only, never sent to the browser

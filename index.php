@@ -339,6 +339,7 @@ function contactLink(string $type): string
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <?php include __DIR__ . '/includes/consent-head.php'; ?>
     <title><?= e($t['meta']['title']) ?></title>
     <meta name="description" content="<?= e($t['meta']['description']) ?>">
     <meta name="robots" content="<?= $isPreview ? 'noindex, nofollow' : 'index, follow' ?>">
@@ -765,6 +766,7 @@ function contactLink(string $type): string
     </main>
 
     <?php include __DIR__ . '/includes/footer.php'; ?>
+    <?php include __DIR__ . '/includes/cookie-banner.php'; ?>
 
     <?php if ($whatsappUrl !== ''): ?>
         <a href="<?= e($whatsappUrl) ?>" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="<?= e($t['contact']['whatsapp']) ?>">
