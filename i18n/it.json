@@ -2,9 +2,27 @@
     "lang": "it",
     "meta": {
         "title": "IntuiFy | App, e-commerce e software su misura",
-        "description": "Sviluppo di app iOS e Android, negozi online, software aziendale e intelligenza artificiale. IntuiFy Ventures, S.L., da Maiorca.",
+        "description": "Consulenza informatica e sviluppo di app iOS e Android, negozi online, piattaforme web, software aziendale e intelligenza artificiale. IntuiFy Ventures, S.L., da Maiorca.",
         "og_locale": "it_IT",
         "og_image_alt": "IntuiFy: app, e-commerce e software su misura per le aziende"
+    },
+    "seo": {
+        "consulting": {
+            "name": "Consulenza informatica",
+            "description": "Consulenza per scegliere la soluzione tecnologica giusta, valutare i sistemi esistenti e pianificare la digitalizzazione dell'azienda."
+        },
+        "knows_about": [
+            "Consulenza informatica",
+            "Consulenza tecnologica",
+            "Sviluppo web",
+            "Negozi online ed e-commerce",
+            "Piattaforme web su misura",
+            "Sviluppo di app iOS e Android",
+            "Software aziendale e CRM",
+            "Intelligenza artificiale per le aziende",
+            "Automazione dei processi",
+            "Digitalizzazione delle aziende"
+        ]
     },
     "nav": {
         "services": "Servizi",
@@ -33,7 +51,7 @@
     },
     "services": {
         "title": "Soluzioni digitali per la tua azienda",
-        "intro": "Sviluppiamo ogni progetto in base alle esigenze della tua attività, con un ambito definito, un preventivo chiaro e un supporto tecnico costante.",
+        "intro": "Sviluppiamo ogni progetto in base alle esigenze della tua attività, con un ambito definito, un preventivo chiaro e un supporto tecnico costante. Se non sai ancora quale soluzione ti serve, ti consigliamo noi: analizziamo il tuo caso e ti indichiamo l’opzione tecnologica più adatta.",
         "items": [
             {
                 "id": "web",
@@ -64,7 +82,7 @@
             {
                 "id": "software",
                 "title": "Software aziendale",
-                "description": "Creiamo strumenti su misura per organizzare le informazioni, controllare le attività e ridurre il lavoro manuale.",
+                "description": "Creiamo piattaforme web e strumenti su misura per organizzare le informazioni, controllare le attività e ridurre il lavoro manuale.",
                 "features": [
                     "Gestionali e CRM",
                     "Dashboard e indicatori (KPI)",

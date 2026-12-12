@@ -55,6 +55,9 @@
 # Disable directory listing
 Options -Indexes
 
+# Plain-text files (robots.txt, llms.txt) contain accents: declare UTF-8
+AddCharset UTF-8 .txt
+
 # Protect sensitive files
 <FilesMatch "^\.">
     Order allow,deny

@@ -253,6 +253,81 @@ function novaAsset(string $path): string
     return $path . '?v=' . (is_file($full) ? filemtime($full) : time());
 }
 
+/**
+ * schema.org graph for search engines and AI assistants: who IntuiFy is, what it offers,
+ * where and in which languages, and its own published products. Built from the same
+ * i18n texts and projects list the page shows, so it never claims anything the page doesn't.
+ */
+function structuredData(array $t, array $config, array $projects, string $lang, string $email): array
+{
+    $orgId = SITE_URL . '/#organization';
+    $phone = (string) ($config['whatsapp_number'] ?? '') !== '' ? '+' . $config['whatsapp_number'] : null;
+    $offer = fn(string $name, string $description) => [
+        '@type'       => 'Offer',
+        'itemOffered' => ['@type' => 'Service', 'name' => $name, 'description' => $description, 'provider' => ['@id' => $orgId]],
+    ];
+    $offers = [$offer($t['seo']['consulting']['name'], $t['seo']['consulting']['description'])];
+    foreach ($t['services']['items'] as $service) {
+        $offers[] = $offer($service['title'], $service['description']);
+    }
+
+    $organization = array_filter([
+        '@type'           => ['Organization', 'ProfessionalService'],
+        '@id'             => $orgId,
+        'name'            => 'IntuiFy',
+        'legalName'       => 'IntuiFy Ventures, S.L.',
+        'taxID'           => (string) ($config['company_vat'] ?? '') ?: null,
+        'url'             => SITE_URL . '/',
+        'logo'            => SITE_URL . '/assets/logo.png',
+        'image'           => SITE_URL . '/assets/og-image.jpg',
+        'description'     => $t['meta']['description'],
+        'email'           => $email,
+        'telephone'       => $phone,
+        'address'         => ['@type' => 'PostalAddress', 'addressRegion' => 'Illes Balears', 'addressCountry' => 'ES'],
+        'areaServed'      => [
+            ['@type' => 'Place', 'name' => 'Mallorca'],
+            ['@type' => 'AdministrativeArea', 'name' => 'Illes Balears'],
+            ['@type' => 'Country', 'name' => 'ES'],
+        ],
+        'knowsLanguage'   => SITE_LANGS,
+        'knowsAbout'      => $t['seo']['knows_about'],
+        'contactPoint'    => array_filter([
+            '@type'             => 'ContactPoint',
+            'contactType'       => 'sales',
+            'email'             => $email,
+            'telephone'         => $phone,
+            'url'               => SITE_URL . '/?lang=' . $lang . '#contacto',
+            'availableLanguage' => SITE_LANGS,
+        ]),
+        'hasOfferCatalog' => ['@type' => 'OfferCatalog', 'name' => $t['services']['title'], 'itemListElement' => $offers],
+    ]);
+
+    $graph = [
+        $organization,
+        ['@type' => 'WebSite', '@id' => SITE_URL . '/#website', 'url' => SITE_URL . '/', 'name' => 'IntuiFy', 'inLanguage' => $lang, 'publisher' => ['@id' => $orgId]],
+    ];
+    // Own products that are live (client work stays out: it is not IntuiFy's product)
+    foreach ($projects as $p) {
+        if ($p['kind'] !== 'own' || !in_array($p['status'], ['operativo', 'publicado'], true)) {
+            continue;
+        }
+        $text = $p['text'][$lang] ?? $p['text']['es'];
+        $isApp = isset($p['links']['app_store']) || isset($p['links']['google_play']);
+        $graph[] = array_filter([
+            '@type'               => 'SoftwareApplication',
+            'name'                => $p['name'],
+            'description'         => $text['solution'],
+            'applicationCategory' => $isApp ? 'MobileApplication' : 'BusinessApplication',
+            'operatingSystem'     => $isApp ? 'iOS, Android' : 'Web',
+            'url'                 => $p['links']['web'] ?? null,
+            'sameAs'              => array_values(array_filter([$p['links']['app_store'] ?? null, $p['links']['google_play'] ?? null])) ?: null,
+            'publisher'           => ['@id' => $orgId],
+        ]);
+    }
+
+    return ['@context' => 'https://schema.org', '@graph' => $graph];
+}
+
 /** Link to the contact form with a request type preselected (works without JS too). */
 function contactLink(string $type): string
 {
@@ -289,17 +364,7 @@ function contactLink(string $type): string
     <meta name="twitter:description" content="<?= e($t['meta']['description']) ?>">
     <meta name="twitter:image" content="<?= SITE_URL ?>/assets/og-image.jpg">
     <script type="application/ld+json">
-    <?= json_encode([
-        '@context'    => 'https://schema.org',
-        '@type'       => 'Organization',
-        'name'        => 'IntuiFy',
-        'legalName'   => 'IntuiFy Ventures, S.L.',
-        'url'         => SITE_URL . '/',
-        'logo'        => SITE_URL . '/assets/logo.png',
-        'email'       => $contactEmail,
-        'description' => $t['meta']['description'],
-        'address'     => ['@type' => 'PostalAddress', 'addressRegion' => 'Illes Balears', 'addressCountry' => 'ES'],
-    ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) ?>
+    <?= json_encode(structuredData($t, $config, $projects, $currentLang, $contactEmail), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) ?>
     </script>
 
     <link rel="icon" href="logo/intuifylogo.svg" type="image/svg+xml">

@@ -1,0 +1,43 @@
+# IntuiFy
+
+> IntuiFy Ventures, S.L. es una empresa de desarrollo de software con sede en Mallorca (Illes Balears, España). Ofrece consultoría tecnológica e informática y desarrolla páginas web, tiendas online, plataformas web, apps iOS y Android, software empresarial a medida y soluciones con inteligencia artificial para empresas. Atiende en español, italiano e inglés.
+
+Web: https://intuify.net/ · Contacto y presupuestos: https://intuify.net/#contacto · Email: info@intuify.net · WhatsApp: +34 645 405 502
+
+## Servicios
+
+- Consultoría tecnológica: asesoramiento para elegir la solución adecuada, revisar los sistemas existentes y planificar la digitalización de la empresa.
+- Web y e-commerce: webs corporativas, tiendas online y catálogos digitales, pagos online, gestión de productos, pedidos y clientes, paneles de administración usables desde el móvil.
+- Apps iOS y Android: diseño de la experiencia de usuario, desarrollo, conexión con los sistemas de la empresa, publicación en App Store y Google Play, mantenimiento y actualizaciones.
+- Software empresarial y plataformas web a medida: programas de gestión y CRM, dashboards e indicadores (KPI), gestión de clientes, documentos y operaciones, roles y permisos, integraciones, informes y automatizaciones.
+- Inteligencia artificial y automatización: asistentes y chatbots, procesamiento de documentos, automatización de tareas repetitivas, integración con los procesos de la empresa.
+- Partner técnico para agencias de marketing, diseño y comunicación, también bajo la marca de la agencia.
+
+## Cómo trabaja
+
+1. Entiende el proyecto: qué se necesita, quién usará la solución y qué objetivos debe cumplir.
+2. Define alcance y presupuesto antes de empezar: funcionalidades, entregables, plazos y condiciones.
+3. Diseña y desarrolla, mostrando los avances en las etapas acordadas.
+4. Prueba, pone en marcha y explica cómo usar la solución.
+5. Ofrece mantenimiento, soporte y mejoras.
+
+## Proyectos
+
+- [Auterio](https://auterio.net/): producto propio. Plataforma web para concesionarios de vehículos: stock, CRM y seguimiento comercial, documentación, subastas B2B, logística e indicadores. Operativo.
+- [BUBBLO](https://bubblo.es/): producto propio. App iOS y Android para acuariofilia, con registro de parámetros, mantenimiento y un asistente de IA. Publicada en App Store y Google Play.
+- [Eco Andratx](https://ecoandratx.es/): producto propio. Guía de reciclaje de Andratx en app y web, con escáner de residuos por IA, calendario de recogida y chat en 5 idiomas. Publicada en App Store y Google Play.
+- Aquatrópolis: proyecto para cliente. Tienda online de una tienda de acuarios y terrarios de Palma. En desarrollo.
+
+## English
+
+IntuiFy Ventures, S.L. is a software development company based in Mallorca, Spain. It offers IT and technology consulting and builds websites, online stores, custom web platforms, iOS and Android apps, business software (CRM, dashboards, management tools) and AI solutions (assistants, chatbots, document processing, automation) for businesses, and works as a technical partner for agencies. It works in Spanish, Italian and English. Contact: https://intuify.net/?lang=en#contacto
+
+## Italiano
+
+IntuiFy Ventures, S.L. è un'azienda di sviluppo software con sede a Maiorca, in Spagna. Offre consulenza informatica e tecnologica e realizza siti web, negozi online, piattaforme web su misura, app iOS e Android, software aziendale (CRM, dashboard, gestionali) e soluzioni di intelligenza artificiale (assistenti, chatbot, elaborazione di documenti, automazioni) per le aziende, e lavora come partner tecnico per le agenzie. Parla spagnolo, italiano e inglese. Contatti: https://intuify.net/?lang=it#contacto
+
+## Más información
+
+- [Página principal](https://intuify.net/?lang=es)
+- [Política de privacidad](https://intuify.net/privacy.php?lang=es)
+- [Aviso legal](https://intuify.net/terms.php?lang=es)
