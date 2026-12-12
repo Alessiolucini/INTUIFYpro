@@ -56,6 +56,9 @@ $assetBase = $navBase === '' ? '' : '/';
                 <a href="<?= $assetBase ?>privacy.php?lang=<?= $currentLang ?>"><?= htmlspecialchars($t['footer']['legal']['privacy']) ?></a>
                 <a href="<?= $assetBase ?>terms.php?lang=<?= $currentLang ?>"><?= htmlspecialchars($t['footer']['legal']['legal_notice']) ?></a>
                 <a href="<?= $assetBase ?>privacy.php?lang=<?= $currentLang ?>#cookies"><?= htmlspecialchars($t['footer']['legal']['cookies']) ?></a>
+                <?php if (!empty($config['gtm_id'])): ?>
+                    <button type="button" data-cookie-settings hidden><?= htmlspecialchars($t['footer']['legal']['cookie_settings']) ?></button>
+                <?php endif; ?>
             </nav>
         </div>
     </div>

@@ -40,6 +40,7 @@ function renderLegalPage(array $docs): void
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <?php include __DIR__ . '/consent-head.php'; ?>
     <title><?= htmlspecialchars($doc['meta_title']) ?></title>
     <meta name="description" content="<?= htmlspecialchars($doc['meta_description']) ?>">
     <meta name="robots" content="<?= $isPreview ? 'noindex, nofollow' : 'index, follow' ?>">
@@ -86,6 +87,7 @@ function renderLegalPage(array $docs): void
     </main>
 
     <?php include __DIR__ . '/footer.php'; ?>
+    <?php include __DIR__ . '/cookie-banner.php'; ?>
     <script>
         const btn = document.getElementById('mobile-menu-btn'), menu = document.getElementById('mobile-menu');
         btn?.addEventListener('click', () => { const open = btn.getAttribute('aria-expanded') !== 'true'; btn.setAttribute('aria-expanded', String(open)); menu.classList.toggle('is-open', open); });

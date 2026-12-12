@@ -249,10 +249,35 @@
         "legal": {
             "privacy": "Política de privacidad",
             "legal_notice": "Aviso legal",
-            "cookies": "Cookies"
+            "cookies": "Cookies",
+            "cookie_settings": "Configurar cookies"
         },
         "vat": "CIF",
         "copyright": "© {year} IntuiFy Ventures, S.L. Todos los derechos reservados."
+    },
+    "cookies": {
+        "title": "Cookies",
+        "text": "Con tu permiso, usamos cookies de Google para medir de forma agregada las visitas a la web y la eficacia de nuestras campañas. Puedes aceptarlas, rechazarlas o elegir cuáles. Más información en la {policy}.",
+        "policy": "política de cookies",
+        "reject": "Rechazar",
+        "settings": "Configurar",
+        "accept": "Aceptar",
+        "reject_all": "Rechazar todo",
+        "save": "Guardar selección",
+        "accept_all": "Aceptar todo",
+        "necessary": {
+            "title": "Necesarias",
+            "always": "Siempre activas",
+            "desc": "Hacen funcionar la web: idioma, protección del formulario y tu elección sobre las cookies."
+        },
+        "analytics": {
+            "title": "Analíticas",
+            "desc": "Cuentan las visitas y muestran qué páginas se consultan, en datos agregados (Google Analytics)."
+        },
+        "marketing": {
+            "title": "Marketing",
+            "desc": "Miden si nuestros anuncios funcionan y permiten mostrarlos a quien ya ha visitado la web (por ejemplo, Google Ads)."
+        }
     },
     "email": {
         "reply_subject": "Gracias por contactar con IntuiFy, {name}",
